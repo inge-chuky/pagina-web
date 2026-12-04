@@ -1,0 +1,10 @@
+Coloca la carpeta "Scripts TEC" junto a tu index.html.
+Antes de </body>, reemplaza las dos etiquetas de scripts actuales por estas:
+
+<script src="Scripts TEC/bootstrap.bundle.min.js"></script>
+<script src="Scripts TEC/script.js"></script>
+
+Carga Bootstrap primero. No conserves también las etiquetas anteriores,
+para evitar cargar los mismos scripts dos veces.
+
+Estos archivos corresponden a la página TEC que acabamos de adaptar.
